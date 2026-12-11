@@ -1,0 +1,32 @@
+Jordan Ellery
+Email: jordan.ellery@example.com | Phone: 01234 567890
+Location: Leeds, UK
+
+PROFILE
+Junior software developer with two years of experience building web
+applications and internal tools. Comfortable working in agile teams and
+enjoys automating repetitive work with python scripts.
+
+Skills:  Python, sql , JavaScript,Git,   Docker, HTML, CSS , python, Linux
+
+EXPERIENCE
+
+Software Developer - Brightwater Logistics (2024 - Present)
+- Built a REST API using Flask and PostgreSQL to track deliveries.
+- Wrote unit tests with pytest, raising test coverage from 40% to 85%.
+- Containerised services with docker and deployed them to AWS.
+- Created dashboards in JavaScript and React for the operations team.
+
+IT Support Intern - Northgate College (2023 - 2024)
+- Automated user account setup with Bash scripts on Linux servers.
+- Maintained a small MySQL database of equipment loans.
+- Wrote a C++ tool to read barcode scanner input.
+
+EDUCATION
+BSc Computer Science - University of Leeds (2020 - 2023)
+Modules included Data Structures, Algorithms, Databases and Machine Learning.
+
+ADDITIONAL
+- Strong communication and teamwork skills.
+- Full UK driving licence.
+- Hobbies: Rock climbing, chess, and Reading science fiction.
